@@ -1,0 +1,103 @@
+# ===========================
+# PYTHON BASICS
+# ===========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+pytest_cache/
+
+# ===========================
+# ENVIRONMENTS
+# ===========================
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# ===========================
+# APPLICATION FILES
+# ===========================
+
+# Local SQLite database
+sca.db
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# IDE-specific files
+.vscode/
+.idea/
+*.code-workspace
+
+# Mac & Windows system files
+.DS_Store
+Thumbs.db
+
+# ===========================
+# LOGS and DEBUG FILES
+# ===========================
+
+*.log
+logs/
+*.pid
+
+# ===========================
+# PROJECT SPECIFIC
+# ===========================
+
+
+# Coverage & reports
+report.html
+reports/
+
+# ===========================
+# 🐳 DOCKER (if added later)
+# ===========================
+
+docker-compose.override.yml
+*.env.docker
